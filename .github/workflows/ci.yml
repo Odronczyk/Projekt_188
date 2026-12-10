@@ -10,7 +10,7 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements-dev.txt pip-audit
       - run: ruff check app scripts tests
-      - run: pytest --cov-fail-under=70
+      - run: python -m pytest --cov-fail-under=70
       - run: python -m scripts.evaluate
       - run: python -m scripts.export_api
       - run: pip-audit -r requirements.txt
