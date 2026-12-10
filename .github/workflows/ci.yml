@@ -1,0 +1,23 @@
+name: Quality checks
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt pip-audit
+      - run: ruff check app scripts tests
+      - run: pytest --cov-fail-under=70
+      - run: python -m scripts.evaluate
+      - run: python -m scripts.export_api
+      - run: pip-audit -r requirements.txt
+      - run: mkdocs build --strict
+      - run: docker build -t clarifyroom:ci .
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: reports

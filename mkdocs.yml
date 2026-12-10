@@ -1,0 +1,20 @@
+site_name: ClarifyRoom — Projekt 188
+site_description: Ewaluacja zachowania systemu przy nieprecyzyjnych poleceniach
+docs_dir: docs
+site_dir: site
+theme: mkdocs
+nav:
+- Start: index.md
+- 1 Wprowadzenie: 01.md
+- 2 Metryka i historia wersji: 02.md
+- 3 Wymagania i przypadki użycia: 03.md
+- 4 Architektura i decyzje: 04.md
+- 5 Implementacja: 05.md
+- 6 Testy i ewaluacja: 06.md
+- 7 Bezpieczeństwo i prywatność: 07.md
+- 8 Wdrożenie i odtwarzalność: 08.md
+- 9 Podręcznik użytkownika i API: 09.md
+- 10 Sprawozdanie końcowe: 10.md
+- 11 Wymagania formalne: 11.md
+- 12 Lista kontrolna: 12.md
+- 13 Literatura: 13.md

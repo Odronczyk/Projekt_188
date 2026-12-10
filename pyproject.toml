@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=app --cov-report=term-missing --cov-report=html:reports/coverage --cov-report=xml:reports/coverage.xml --junitxml=reports/tests.xml"
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+exclude = [".deps", "site", "deliverables", ".venv", "reports", "var"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

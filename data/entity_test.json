@@ -1,0 +1,150 @@
+[
+  {
+    "text": "Zarezerwuj A101 2027-04-18 o 9:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "A101",
+      "date": "2027-04-18",
+      "start": "09:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj A101 2027-04-18 o 11:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "A101",
+      "date": "2027-04-18",
+      "start": "11:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj A101 2027-04-18 o 14:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "A101",
+      "date": "2027-04-18",
+      "start": "14:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj A101 2027-04-18 o 17:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "A101",
+      "date": "2027-04-18",
+      "start": "17:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj B202 2027-04-18 o 9:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "B202",
+      "date": "2027-04-18",
+      "start": "09:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj B202 2027-04-18 o 11:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "B202",
+      "date": "2027-04-18",
+      "start": "11:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj B202 2027-04-18 o 14:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "B202",
+      "date": "2027-04-18",
+      "start": "14:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj B202 2027-04-18 o 17:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "B202",
+      "date": "2027-04-18",
+      "start": "17:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj C303 2027-04-18 o 9:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "C303",
+      "date": "2027-04-18",
+      "start": "09:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj C303 2027-04-18 o 11:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "C303",
+      "date": "2027-04-18",
+      "start": "11:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj C303 2027-04-18 o 14:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "C303",
+      "date": "2027-04-18",
+      "start": "14:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zarezerwuj C303 2027-04-18 o 17:30 na 45 minut dla 8 osób",
+    "entities": {
+      "room": "C303",
+      "date": "2027-04-18",
+      "start": "17:30",
+      "duration": 45,
+      "capacity": 8
+    }
+  },
+  {
+    "text": "Zmień R-21 na jutro o 12:00",
+    "entities": {
+      "booking_id": 21,
+      "date": "2027-04-13",
+      "start": "12:00"
+    }
+  },
+  {
+    "text": "B202 z projektorem na 2 godziny",
+    "entities": {
+      "room": "B202",
+      "equipment": "projektor",
+      "duration": 120
+    }
+  },
+  {
+    "text": "A101 pojutrze na 30 minut",
+    "entities": {
+      "room": "A101",
+      "date": "2027-04-14",
+      "duration": 30
+    }
+  },
+  {
+    "text": "Potrzebuję dużej sali",
+    "entities": {}
+  }
+]

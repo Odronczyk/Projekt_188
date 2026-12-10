@@ -1,0 +1,16 @@
+.deps/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+var/
+site/
+build/
+.env
+*.zip
+.models/
+node_modules/
+*.log
+*.bundle

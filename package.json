@@ -1,0 +1,12 @@
+{
+  "name": "clarifyroom-project-188",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "scripts": {
+    "qa:browser": "node scripts/browser_review.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright": "1.62.1"
+  }
+}

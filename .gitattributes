@@ -1,0 +1,7 @@
+# Preserve dataset and measured-report bytes, including their recorded hashes.
+data/* -text
+reports/*.json -text
+reports/*.csv -text
+*.docx binary
+*.pdf binary
+*.png binary

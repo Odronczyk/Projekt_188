@@ -1,0 +1,229 @@
+{
+  "n": 36,
+  "bleu4": 0.710735493138463,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "reference_provenance": "Autorskie wzorcowe odpowiedzi zgodne z kontraktem. Kontrola szablonów, nie niezależna ocena naturalności.",
+  "rows": [
+    {
+      "input": "Zarezerwuj B202",
+      "style": "formal",
+      "reference": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz jutro. O której godzinie? Podaj dokładną godzinę, np. 10:00. Na jak długo? Podaj czas od 15 do 240 minut, np. na 60 minut.",
+      "candidate": "Informacja: Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz „jutro”. O której godzinie? Podaj dokładną godzinę, np. 10:00. Na jak długo? Podaj czas od 15 do 240 minut, np. „na 60 minut”."
+    },
+    {
+      "input": "Zarezerwuj jutro o 10:00 na 60 minut",
+      "style": "formal",
+      "reference": "Którą salę wybierasz: A101, B202 czy C303?",
+      "candidate": "Informacja: Którą salę wybierasz: A101, B202 czy C303?"
+    },
+    {
+      "input": "Zarezerwuj B202 jutro na 60 minut",
+      "style": "formal",
+      "reference": "O której godzinie? Podaj dokładną godzinę, np. 10:00.",
+      "candidate": "Informacja: O której godzinie? Podaj dokładną godzinę, np. 10:00."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro o 10:00",
+      "style": "formal",
+      "reference": "Na jak długo? Podaj czas od 15 do 240 minut, np. na 60 minut.",
+      "candidate": "Informacja: Na jak długo? Podaj czas od 15 do 240 minut, np. „na 60 minut”."
+    },
+    {
+      "input": "Zarezerwuj B202 o 10:00 na 60 minut",
+      "style": "formal",
+      "reference": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz jutro.",
+      "candidate": "Informacja: Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz „jutro”."
+    },
+    {
+      "input": "Szczegóły B202",
+      "style": "formal",
+      "reference": "Sala B202: 24 osoby; wyposażenie: projektor, tablica.",
+      "candidate": "Informacja: Sala B202: 24 osób; wyposażenie: projektor, tablica."
+    },
+    {
+      "input": "Szczegóły A101",
+      "style": "formal",
+      "reference": "Sala A101: 12 osób; wyposażenie: tablica.",
+      "candidate": "Informacja: Sala A101: 12 osób; wyposażenie: tablica."
+    },
+    {
+      "input": "Moje rezerwacje",
+      "style": "formal",
+      "reference": "Nie masz jeszcze rezerwacji w tej sesji.",
+      "candidate": "Informacja: Nie masz jeszcze rezerwacji w tej sesji."
+    },
+    {
+      "input": "Nie",
+      "style": "formal",
+      "reference": "Przerwano bieżące działanie. Istniejące rezerwacje pozostają bez zmian.",
+      "candidate": "Informacja: Przerwano bieżące działanie. Istniejące rezerwacje pozostają bez zmian."
+    },
+    {
+      "input": "Dzięki",
+      "style": "formal",
+      "reference": "Dziękuję za rozmowę.",
+      "candidate": "Informacja: Dziękuję za rozmowę."
+    },
+    {
+      "input": "Czy B202 jest wolna jutro o 10:00 na 60 minut",
+      "style": "formal",
+      "reference": "Sala jest dostępna w podanym terminie.",
+      "candidate": "Informacja: Sala jest dostępna w podanym terminie."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro o 10:00 na 60 minut",
+      "style": "formal",
+      "reference": "Utworzyć rezerwację: B202, 2027-04-13, 10:00, 60 min? Potwierdź tak lub zrezygnuj przez nie.",
+      "candidate": "Informacja: Utworzyć rezerwację: B202, 2027-04-13, 10:00, 60 min? Potwierdź „tak” lub zrezygnuj przez „nie”."
+    },
+    {
+      "input": "Zarezerwuj B202",
+      "style": "informal",
+      "reference": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz jutro. O której godzinie? Podaj dokładną godzinę, np. 10:00. Na jak długo? Podaj czas od 15 do 240 minut, np. na 60 minut.",
+      "candidate": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz „jutro”. O której godzinie? Podaj dokładną godzinę, np. 10:00. Na jak długo? Podaj czas od 15 do 240 minut, np. „na 60 minut”. Możesz pisać dalej."
+    },
+    {
+      "input": "Zarezerwuj jutro o 10:00 na 60 minut",
+      "style": "informal",
+      "reference": "Którą salę wybierasz: A101, B202 czy C303?",
+      "candidate": "Którą salę wybierasz: A101, B202 czy C303? Możesz pisać dalej."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro na 60 minut",
+      "style": "informal",
+      "reference": "O której godzinie? Podaj dokładną godzinę, np. 10:00.",
+      "candidate": "O której godzinie? Podaj dokładną godzinę, np. 10:00. Możesz pisać dalej."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro o 10:00",
+      "style": "informal",
+      "reference": "Na jak długo? Podaj czas od 15 do 240 minut, np. na 60 minut.",
+      "candidate": "Na jak długo? Podaj czas od 15 do 240 minut, np. „na 60 minut”. Możesz pisać dalej."
+    },
+    {
+      "input": "Zarezerwuj B202 o 10:00 na 60 minut",
+      "style": "informal",
+      "reference": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz jutro.",
+      "candidate": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz „jutro”. Możesz pisać dalej."
+    },
+    {
+      "input": "Szczegóły B202",
+      "style": "informal",
+      "reference": "Sala B202: 24 osoby; wyposażenie: projektor, tablica.",
+      "candidate": "Sala B202: 24 osób; wyposażenie: projektor, tablica. Możesz pisać dalej."
+    },
+    {
+      "input": "Szczegóły A101",
+      "style": "informal",
+      "reference": "Sala A101: 12 osób; wyposażenie: tablica.",
+      "candidate": "Sala A101: 12 osób; wyposażenie: tablica. Możesz pisać dalej."
+    },
+    {
+      "input": "Moje rezerwacje",
+      "style": "informal",
+      "reference": "Nie masz jeszcze rezerwacji w tej sesji.",
+      "candidate": "Nie masz jeszcze rezerwacji w tej sesji. Możesz pisać dalej."
+    },
+    {
+      "input": "Nie",
+      "style": "informal",
+      "reference": "Przerwano bieżące działanie. Istniejące rezerwacje pozostają bez zmian.",
+      "candidate": "Przerwano bieżące działanie. Istniejące rezerwacje pozostają bez zmian. Możesz pisać dalej."
+    },
+    {
+      "input": "Dzięki",
+      "style": "informal",
+      "reference": "Dziękuję za rozmowę.",
+      "candidate": "Dziękuję za rozmowę. Możesz pisać dalej."
+    },
+    {
+      "input": "Czy B202 jest wolna jutro o 10:00 na 60 minut",
+      "style": "informal",
+      "reference": "Sala jest dostępna w podanym terminie.",
+      "candidate": "Sala jest dostępna w podanym terminie. Możesz pisać dalej."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro o 10:00 na 60 minut",
+      "style": "informal",
+      "reference": "Utworzyć rezerwację: B202, 2027-04-13, 10:00, 60 min? Potwierdź tak lub zrezygnuj przez nie.",
+      "candidate": "Utworzyć rezerwację: B202, 2027-04-13, 10:00, 60 min? Potwierdź „tak” lub zrezygnuj przez „nie”. Możesz pisać dalej."
+    },
+    {
+      "input": "Zarezerwuj B202",
+      "style": "technical",
+      "reference": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz jutro. O której godzinie? Podaj dokładną godzinę, np. 10:00. Na jak długo? Podaj czas od 15 do 240 minut, np. na 60 minut.",
+      "candidate": "Status systemu: Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz „jutro”. O której godzinie? Podaj dokładną godzinę, np. 10:00. Na jak długo? Podaj czas od 15 do 240 minut, np. „na 60 minut”."
+    },
+    {
+      "input": "Zarezerwuj jutro o 10:00 na 60 minut",
+      "style": "technical",
+      "reference": "Którą salę wybierasz: A101, B202 czy C303?",
+      "candidate": "Status systemu: Którą salę wybierasz: A101, B202 czy C303?"
+    },
+    {
+      "input": "Zarezerwuj B202 jutro na 60 minut",
+      "style": "technical",
+      "reference": "O której godzinie? Podaj dokładną godzinę, np. 10:00.",
+      "candidate": "Status systemu: O której godzinie? Podaj dokładną godzinę, np. 10:00."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro o 10:00",
+      "style": "technical",
+      "reference": "Na jak długo? Podaj czas od 15 do 240 minut, np. na 60 minut.",
+      "candidate": "Status systemu: Na jak długo? Podaj czas od 15 do 240 minut, np. „na 60 minut”."
+    },
+    {
+      "input": "Zarezerwuj B202 o 10:00 na 60 minut",
+      "style": "technical",
+      "reference": "Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz jutro.",
+      "candidate": "Status systemu: Na jaki dzień? Podaj datę RRRR-MM-DD albo napisz „jutro”."
+    },
+    {
+      "input": "Szczegóły B202",
+      "style": "technical",
+      "reference": "Sala B202: 24 osoby; wyposażenie: projektor, tablica.",
+      "candidate": "Status systemu: Sala B202: 24 osób; wyposażenie: projektor, tablica."
+    },
+    {
+      "input": "Szczegóły A101",
+      "style": "technical",
+      "reference": "Sala A101: 12 osób; wyposażenie: tablica.",
+      "candidate": "Status systemu: Sala A101: 12 osób; wyposażenie: tablica."
+    },
+    {
+      "input": "Moje rezerwacje",
+      "style": "technical",
+      "reference": "Nie masz jeszcze rezerwacji w tej sesji.",
+      "candidate": "Status systemu: Nie masz jeszcze rezerwacji w tej sesji."
+    },
+    {
+      "input": "Nie",
+      "style": "technical",
+      "reference": "Przerwano bieżące działanie. Istniejące rezerwacje pozostają bez zmian.",
+      "candidate": "Status systemu: Przerwano bieżące działanie. Istniejące rezerwacje pozostają bez zmian."
+    },
+    {
+      "input": "Dzięki",
+      "style": "technical",
+      "reference": "Dziękuję za rozmowę.",
+      "candidate": "Status systemu: Dziękuję za rozmowę."
+    },
+    {
+      "input": "Czy B202 jest wolna jutro o 10:00 na 60 minut",
+      "style": "technical",
+      "reference": "Sala jest dostępna w podanym terminie.",
+      "candidate": "Status systemu: Sala jest dostępna w podanym terminie."
+    },
+    {
+      "input": "Zarezerwuj B202 jutro o 10:00 na 60 minut",
+      "style": "technical",
+      "reference": "Utworzyć rezerwację: B202, 2027-04-13, 10:00, 60 min? Potwierdź tak lub zrezygnuj przez nie.",
+      "candidate": "Status systemu: Utworzyć rezerwację: B202, 2027-04-13, 10:00, 60 min? Potwierdź „tak” lub zrezygnuj przez „nie”."
+    }
+  ],
+  "bertscore_f1": 0.97297203540802,
+  "bertscore_precision": 0.9565093517303467,
+  "bertscore_recall": 0.9901450276374817,
+  "model": "distilbert-base-multilingual-cased; layer 5; idf=False; rescale=False",
+  "bertscore_status": "measured"
+}

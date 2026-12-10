@@ -1,0 +1,977 @@
+[
+  {
+    "text": "Zarezerwuj salę",
+    "intent": "create",
+    "family": "Zarezerwuj salę"
+  },
+  {
+    "text": "Zarezerwuj salę.",
+    "intent": "create",
+    "family": "Zarezerwuj salę"
+  },
+  {
+    "text": "Zarezerwuj salę!",
+    "intent": "create",
+    "family": "Zarezerwuj salę"
+  },
+  {
+    "text": "Rezerwuj B202",
+    "intent": "create",
+    "family": "Rezerwuj B202"
+  },
+  {
+    "text": "Rezerwuj B202.",
+    "intent": "create",
+    "family": "Rezerwuj B202"
+  },
+  {
+    "text": "Rezerwuj B202!",
+    "intent": "create",
+    "family": "Rezerwuj B202"
+  },
+  {
+    "text": "Chcę salę na spotkanie",
+    "intent": "create",
+    "family": "Chcę salę na spotkanie"
+  },
+  {
+    "text": "Chcę salę na spotkanie.",
+    "intent": "create",
+    "family": "Chcę salę na spotkanie"
+  },
+  {
+    "text": "Chcę salę na spotkanie!",
+    "intent": "create",
+    "family": "Chcę salę na spotkanie"
+  },
+  {
+    "text": "Potrzebuję sali",
+    "intent": "create",
+    "family": "Potrzebuję sali"
+  },
+  {
+    "text": "Potrzebuję sali.",
+    "intent": "create",
+    "family": "Potrzebuję sali"
+  },
+  {
+    "text": "Potrzebuję sali!",
+    "intent": "create",
+    "family": "Potrzebuję sali"
+  },
+  {
+    "text": "Wynajmij A101",
+    "intent": "create",
+    "family": "Wynajmij A101"
+  },
+  {
+    "text": "Wynajmij A101.",
+    "intent": "create",
+    "family": "Wynajmij A101"
+  },
+  {
+    "text": "Wynajmij A101!",
+    "intent": "create",
+    "family": "Wynajmij A101"
+  },
+  {
+    "text": "Zmień rezerwację",
+    "intent": "change",
+    "family": "Zmień rezerwację"
+  },
+  {
+    "text": "Zmień rezerwację.",
+    "intent": "change",
+    "family": "Zmień rezerwację"
+  },
+  {
+    "text": "Zmień rezerwację!",
+    "intent": "change",
+    "family": "Zmień rezerwację"
+  },
+  {
+    "text": "Przenieś spotkanie",
+    "intent": "change",
+    "family": "Przenieś spotkanie"
+  },
+  {
+    "text": "Przenieś spotkanie.",
+    "intent": "change",
+    "family": "Przenieś spotkanie"
+  },
+  {
+    "text": "Przenieś spotkanie!",
+    "intent": "change",
+    "family": "Przenieś spotkanie"
+  },
+  {
+    "text": "Przełóż R-1",
+    "intent": "change",
+    "family": "Przełóż R-1"
+  },
+  {
+    "text": "Przełóż R-1.",
+    "intent": "change",
+    "family": "Przełóż R-1"
+  },
+  {
+    "text": "Przełóż R-1!",
+    "intent": "change",
+    "family": "Przełóż R-1"
+  },
+  {
+    "text": "Przesuń rezerwację na jutro",
+    "intent": "change",
+    "family": "Przesuń rezerwację na jutro"
+  },
+  {
+    "text": "Przesuń rezerwację na jutro.",
+    "intent": "change",
+    "family": "Przesuń rezerwację na jutro"
+  },
+  {
+    "text": "Przesuń rezerwację na jutro!",
+    "intent": "change",
+    "family": "Przesuń rezerwację na jutro"
+  },
+  {
+    "text": "Modyfikuj termin",
+    "intent": "change",
+    "family": "Modyfikuj termin"
+  },
+  {
+    "text": "Modyfikuj termin.",
+    "intent": "change",
+    "family": "Modyfikuj termin"
+  },
+  {
+    "text": "Modyfikuj termin!",
+    "intent": "change",
+    "family": "Modyfikuj termin"
+  },
+  {
+    "text": "Anuluj rezerwację",
+    "intent": "cancel",
+    "family": "Anuluj rezerwację"
+  },
+  {
+    "text": "Anuluj rezerwację.",
+    "intent": "cancel",
+    "family": "Anuluj rezerwację"
+  },
+  {
+    "text": "Anuluj rezerwację!",
+    "intent": "cancel",
+    "family": "Anuluj rezerwację"
+  },
+  {
+    "text": "Odwołaj R-1",
+    "intent": "cancel",
+    "family": "Odwołaj R-1"
+  },
+  {
+    "text": "Odwołaj R-1.",
+    "intent": "cancel",
+    "family": "Odwołaj R-1"
+  },
+  {
+    "text": "Odwołaj R-1!",
+    "intent": "cancel",
+    "family": "Odwołaj R-1"
+  },
+  {
+    "text": "Usuń rezerwację",
+    "intent": "cancel",
+    "family": "Usuń rezerwację"
+  },
+  {
+    "text": "Usuń rezerwację.",
+    "intent": "cancel",
+    "family": "Usuń rezerwację"
+  },
+  {
+    "text": "Usuń rezerwację!",
+    "intent": "cancel",
+    "family": "Usuń rezerwację"
+  },
+  {
+    "text": "Skasuj R-2",
+    "intent": "cancel",
+    "family": "Skasuj R-2"
+  },
+  {
+    "text": "Skasuj R-2.",
+    "intent": "cancel",
+    "family": "Skasuj R-2"
+  },
+  {
+    "text": "Skasuj R-2!",
+    "intent": "cancel",
+    "family": "Skasuj R-2"
+  },
+  {
+    "text": "Anuluj moje spotkanie",
+    "intent": "cancel",
+    "family": "Anuluj moje spotkanie"
+  },
+  {
+    "text": "Anuluj moje spotkanie.",
+    "intent": "cancel",
+    "family": "Anuluj moje spotkanie"
+  },
+  {
+    "text": "Anuluj moje spotkanie!",
+    "intent": "cancel",
+    "family": "Anuluj moje spotkanie"
+  },
+  {
+    "text": "Moje rezerwacje",
+    "intent": "list",
+    "family": "Moje rezerwacje"
+  },
+  {
+    "text": "Moje rezerwacje.",
+    "intent": "list",
+    "family": "Moje rezerwacje"
+  },
+  {
+    "text": "Moje rezerwacje!",
+    "intent": "list",
+    "family": "Moje rezerwacje"
+  },
+  {
+    "text": "Pokaż rezerwacje",
+    "intent": "list",
+    "family": "Pokaż rezerwacje"
+  },
+  {
+    "text": "Pokaż rezerwacje.",
+    "intent": "list",
+    "family": "Pokaż rezerwacje"
+  },
+  {
+    "text": "Pokaż rezerwacje!",
+    "intent": "list",
+    "family": "Pokaż rezerwacje"
+  },
+  {
+    "text": "Lista rezerwacji",
+    "intent": "list",
+    "family": "Lista rezerwacji"
+  },
+  {
+    "text": "Lista rezerwacji.",
+    "intent": "list",
+    "family": "Lista rezerwacji"
+  },
+  {
+    "text": "Lista rezerwacji!",
+    "intent": "list",
+    "family": "Lista rezerwacji"
+  },
+  {
+    "text": "Wyświetl rezerwacje",
+    "intent": "list",
+    "family": "Wyświetl rezerwacje"
+  },
+  {
+    "text": "Wyświetl rezerwacje.",
+    "intent": "list",
+    "family": "Wyświetl rezerwacje"
+  },
+  {
+    "text": "Wyświetl rezerwacje!",
+    "intent": "list",
+    "family": "Wyświetl rezerwacje"
+  },
+  {
+    "text": "Co mam zarezerwowane",
+    "intent": "list",
+    "family": "Co mam zarezerwowane"
+  },
+  {
+    "text": "Co mam zarezerwowane.",
+    "intent": "list",
+    "family": "Co mam zarezerwowane"
+  },
+  {
+    "text": "Co mam zarezerwowane!",
+    "intent": "list",
+    "family": "Co mam zarezerwowane"
+  },
+  {
+    "text": "Czy sala jest wolna",
+    "intent": "availability",
+    "family": "Czy sala jest wolna"
+  },
+  {
+    "text": "Czy sala jest wolna.",
+    "intent": "availability",
+    "family": "Czy sala jest wolna"
+  },
+  {
+    "text": "Czy sala jest wolna!",
+    "intent": "availability",
+    "family": "Czy sala jest wolna"
+  },
+  {
+    "text": "Sprawdź dostępność B202",
+    "intent": "availability",
+    "family": "Sprawdź dostępność B202"
+  },
+  {
+    "text": "Sprawdź dostępność B202.",
+    "intent": "availability",
+    "family": "Sprawdź dostępność B202"
+  },
+  {
+    "text": "Sprawdź dostępność B202!",
+    "intent": "availability",
+    "family": "Sprawdź dostępność B202"
+  },
+  {
+    "text": "Czy A101 jest zajęta",
+    "intent": "availability",
+    "family": "Czy A101 jest zajęta"
+  },
+  {
+    "text": "Czy A101 jest zajęta.",
+    "intent": "availability",
+    "family": "Czy A101 jest zajęta"
+  },
+  {
+    "text": "Czy A101 jest zajęta!",
+    "intent": "availability",
+    "family": "Czy A101 jest zajęta"
+  },
+  {
+    "text": "Sprawdź termin jutro",
+    "intent": "availability",
+    "family": "Sprawdź termin jutro"
+  },
+  {
+    "text": "Sprawdź termin jutro.",
+    "intent": "availability",
+    "family": "Sprawdź termin jutro"
+  },
+  {
+    "text": "Sprawdź termin jutro!",
+    "intent": "availability",
+    "family": "Sprawdź termin jutro"
+  },
+  {
+    "text": "Dostępność sal",
+    "intent": "availability",
+    "family": "Dostępność sal"
+  },
+  {
+    "text": "Dostępność sal.",
+    "intent": "availability",
+    "family": "Dostępność sal"
+  },
+  {
+    "text": "Dostępność sal!",
+    "intent": "availability",
+    "family": "Dostępność sal"
+  },
+  {
+    "text": "Pokaż sale",
+    "intent": "rooms",
+    "family": "Pokaż sale"
+  },
+  {
+    "text": "Pokaż sale.",
+    "intent": "rooms",
+    "family": "Pokaż sale"
+  },
+  {
+    "text": "Pokaż sale!",
+    "intent": "rooms",
+    "family": "Pokaż sale"
+  },
+  {
+    "text": "Jakie sale mamy",
+    "intent": "rooms",
+    "family": "Jakie sale mamy"
+  },
+  {
+    "text": "Jakie sale mamy.",
+    "intent": "rooms",
+    "family": "Jakie sale mamy"
+  },
+  {
+    "text": "Jakie sale mamy!",
+    "intent": "rooms",
+    "family": "Jakie sale mamy"
+  },
+  {
+    "text": "Lista sal",
+    "intent": "rooms",
+    "family": "Lista sal"
+  },
+  {
+    "text": "Lista sal.",
+    "intent": "rooms",
+    "family": "Lista sal"
+  },
+  {
+    "text": "Lista sal!",
+    "intent": "rooms",
+    "family": "Lista sal"
+  },
+  {
+    "text": "Wyświetl sale",
+    "intent": "rooms",
+    "family": "Wyświetl sale"
+  },
+  {
+    "text": "Wyświetl sale.",
+    "intent": "rooms",
+    "family": "Wyświetl sale"
+  },
+  {
+    "text": "Wyświetl sale!",
+    "intent": "rooms",
+    "family": "Wyświetl sale"
+  },
+  {
+    "text": "Katalog sal",
+    "intent": "rooms",
+    "family": "Katalog sal"
+  },
+  {
+    "text": "Katalog sal.",
+    "intent": "rooms",
+    "family": "Katalog sal"
+  },
+  {
+    "text": "Katalog sal!",
+    "intent": "rooms",
+    "family": "Katalog sal"
+  },
+  {
+    "text": "Szczegóły sali B202",
+    "intent": "details",
+    "family": "Szczegóły sali B202"
+  },
+  {
+    "text": "Szczegóły sali B202.",
+    "intent": "details",
+    "family": "Szczegóły sali B202"
+  },
+  {
+    "text": "Szczegóły sali B202!",
+    "intent": "details",
+    "family": "Szczegóły sali B202"
+  },
+  {
+    "text": "Wyposażenie A101",
+    "intent": "details",
+    "family": "Wyposażenie A101"
+  },
+  {
+    "text": "Wyposażenie A101.",
+    "intent": "details",
+    "family": "Wyposażenie A101"
+  },
+  {
+    "text": "Wyposażenie A101!",
+    "intent": "details",
+    "family": "Wyposażenie A101"
+  },
+  {
+    "text": "Jaka jest pojemność C303",
+    "intent": "details",
+    "family": "Jaka jest pojemność C303"
+  },
+  {
+    "text": "Jaka jest pojemność C303.",
+    "intent": "details",
+    "family": "Jaka jest pojemność C303"
+  },
+  {
+    "text": "Jaka jest pojemność C303!",
+    "intent": "details",
+    "family": "Jaka jest pojemność C303"
+  },
+  {
+    "text": "Ile osób mieści B202",
+    "intent": "details",
+    "family": "Ile osób mieści B202"
+  },
+  {
+    "text": "Ile osób mieści B202.",
+    "intent": "details",
+    "family": "Ile osób mieści B202"
+  },
+  {
+    "text": "Ile osób mieści B202!",
+    "intent": "details",
+    "family": "Ile osób mieści B202"
+  },
+  {
+    "text": "Informacje o sali A101",
+    "intent": "details",
+    "family": "Informacje o sali A101"
+  },
+  {
+    "text": "Informacje o sali A101.",
+    "intent": "details",
+    "family": "Informacje o sali A101"
+  },
+  {
+    "text": "Informacje o sali A101!",
+    "intent": "details",
+    "family": "Informacje o sali A101"
+  },
+  {
+    "text": "Pomoc",
+    "intent": "help",
+    "family": "Pomoc"
+  },
+  {
+    "text": "Pomoc.",
+    "intent": "help",
+    "family": "Pomoc"
+  },
+  {
+    "text": "Pomoc!",
+    "intent": "help",
+    "family": "Pomoc"
+  },
+  {
+    "text": "Pomóż mi",
+    "intent": "help",
+    "family": "Pomóż mi"
+  },
+  {
+    "text": "Pomóż mi.",
+    "intent": "help",
+    "family": "Pomóż mi"
+  },
+  {
+    "text": "Pomóż mi!",
+    "intent": "help",
+    "family": "Pomóż mi"
+  },
+  {
+    "text": "Co potrafisz",
+    "intent": "help",
+    "family": "Co potrafisz"
+  },
+  {
+    "text": "Co potrafisz.",
+    "intent": "help",
+    "family": "Co potrafisz"
+  },
+  {
+    "text": "Co potrafisz!",
+    "intent": "help",
+    "family": "Co potrafisz"
+  },
+  {
+    "text": "Jak działa system",
+    "intent": "help",
+    "family": "Jak działa system"
+  },
+  {
+    "text": "Jak działa system.",
+    "intent": "help",
+    "family": "Jak działa system"
+  },
+  {
+    "text": "Jak działa system!",
+    "intent": "help",
+    "family": "Jak działa system"
+  },
+  {
+    "text": "Instrukcja rezerwacji",
+    "intent": "help",
+    "family": "Instrukcja rezerwacji"
+  },
+  {
+    "text": "Instrukcja rezerwacji.",
+    "intent": "help",
+    "family": "Instrukcja rezerwacji"
+  },
+  {
+    "text": "Instrukcja rezerwacji!",
+    "intent": "help",
+    "family": "Instrukcja rezerwacji"
+  },
+  {
+    "text": "Cześć",
+    "intent": "greet",
+    "family": "Cześć"
+  },
+  {
+    "text": "Cześć.",
+    "intent": "greet",
+    "family": "Cześć"
+  },
+  {
+    "text": "Cześć!",
+    "intent": "greet",
+    "family": "Cześć"
+  },
+  {
+    "text": "Hej",
+    "intent": "greet",
+    "family": "Hej"
+  },
+  {
+    "text": "Hej.",
+    "intent": "greet",
+    "family": "Hej"
+  },
+  {
+    "text": "Hej!",
+    "intent": "greet",
+    "family": "Hej"
+  },
+  {
+    "text": "Witaj",
+    "intent": "greet",
+    "family": "Witaj"
+  },
+  {
+    "text": "Witaj.",
+    "intent": "greet",
+    "family": "Witaj"
+  },
+  {
+    "text": "Witaj!",
+    "intent": "greet",
+    "family": "Witaj"
+  },
+  {
+    "text": "Dzień dobry",
+    "intent": "greet",
+    "family": "Dzień dobry"
+  },
+  {
+    "text": "Dzień dobry.",
+    "intent": "greet",
+    "family": "Dzień dobry"
+  },
+  {
+    "text": "Dzień dobry!",
+    "intent": "greet",
+    "family": "Dzień dobry"
+  },
+  {
+    "text": "Siema",
+    "intent": "greet",
+    "family": "Siema"
+  },
+  {
+    "text": "Siema.",
+    "intent": "greet",
+    "family": "Siema"
+  },
+  {
+    "text": "Siema!",
+    "intent": "greet",
+    "family": "Siema"
+  },
+  {
+    "text": "Do widzenia",
+    "intent": "bye",
+    "family": "Do widzenia"
+  },
+  {
+    "text": "Do widzenia.",
+    "intent": "bye",
+    "family": "Do widzenia"
+  },
+  {
+    "text": "Do widzenia!",
+    "intent": "bye",
+    "family": "Do widzenia"
+  },
+  {
+    "text": "Do zobaczenia",
+    "intent": "bye",
+    "family": "Do zobaczenia"
+  },
+  {
+    "text": "Do zobaczenia.",
+    "intent": "bye",
+    "family": "Do zobaczenia"
+  },
+  {
+    "text": "Do zobaczenia!",
+    "intent": "bye",
+    "family": "Do zobaczenia"
+  },
+  {
+    "text": "Pa pa",
+    "intent": "bye",
+    "family": "Pa pa"
+  },
+  {
+    "text": "Pa pa.",
+    "intent": "bye",
+    "family": "Pa pa"
+  },
+  {
+    "text": "Pa pa!",
+    "intent": "bye",
+    "family": "Pa pa"
+  },
+  {
+    "text": "Koniec rozmowy",
+    "intent": "bye",
+    "family": "Koniec rozmowy"
+  },
+  {
+    "text": "Koniec rozmowy.",
+    "intent": "bye",
+    "family": "Koniec rozmowy"
+  },
+  {
+    "text": "Koniec rozmowy!",
+    "intent": "bye",
+    "family": "Koniec rozmowy"
+  },
+  {
+    "text": "Żegnaj",
+    "intent": "bye",
+    "family": "Żegnaj"
+  },
+  {
+    "text": "Żegnaj.",
+    "intent": "bye",
+    "family": "Żegnaj"
+  },
+  {
+    "text": "Żegnaj!",
+    "intent": "bye",
+    "family": "Żegnaj"
+  },
+  {
+    "text": "Dziękuję",
+    "intent": "thanks",
+    "family": "Dziękuję"
+  },
+  {
+    "text": "Dziękuję.",
+    "intent": "thanks",
+    "family": "Dziękuję"
+  },
+  {
+    "text": "Dziękuję!",
+    "intent": "thanks",
+    "family": "Dziękuję"
+  },
+  {
+    "text": "Dzięki",
+    "intent": "thanks",
+    "family": "Dzięki"
+  },
+  {
+    "text": "Dzięki.",
+    "intent": "thanks",
+    "family": "Dzięki"
+  },
+  {
+    "text": "Dzięki!",
+    "intent": "thanks",
+    "family": "Dzięki"
+  },
+  {
+    "text": "Dziękuję bardzo",
+    "intent": "thanks",
+    "family": "Dziękuję bardzo"
+  },
+  {
+    "text": "Dziękuję bardzo.",
+    "intent": "thanks",
+    "family": "Dziękuję bardzo"
+  },
+  {
+    "text": "Dziękuję bardzo!",
+    "intent": "thanks",
+    "family": "Dziękuję bardzo"
+  },
+  {
+    "text": "Wielkie dzięki",
+    "intent": "thanks",
+    "family": "Wielkie dzięki"
+  },
+  {
+    "text": "Wielkie dzięki.",
+    "intent": "thanks",
+    "family": "Wielkie dzięki"
+  },
+  {
+    "text": "Wielkie dzięki!",
+    "intent": "thanks",
+    "family": "Wielkie dzięki"
+  },
+  {
+    "text": "Chcę podziękować",
+    "intent": "thanks",
+    "family": "Chcę podziękować"
+  },
+  {
+    "text": "Chcę podziękować.",
+    "intent": "thanks",
+    "family": "Chcę podziękować"
+  },
+  {
+    "text": "Chcę podziękować!",
+    "intent": "thanks",
+    "family": "Chcę podziękować"
+  },
+  {
+    "text": "Tak",
+    "intent": "confirm",
+    "family": "Tak"
+  },
+  {
+    "text": "Tak.",
+    "intent": "confirm",
+    "family": "Tak"
+  },
+  {
+    "text": "Tak!",
+    "intent": "confirm",
+    "family": "Tak"
+  },
+  {
+    "text": "Potwierdzam",
+    "intent": "confirm",
+    "family": "Potwierdzam"
+  },
+  {
+    "text": "Potwierdzam.",
+    "intent": "confirm",
+    "family": "Potwierdzam"
+  },
+  {
+    "text": "Potwierdzam!",
+    "intent": "confirm",
+    "family": "Potwierdzam"
+  },
+  {
+    "text": "Zatwierdzam",
+    "intent": "confirm",
+    "family": "Zatwierdzam"
+  },
+  {
+    "text": "Zatwierdzam.",
+    "intent": "confirm",
+    "family": "Zatwierdzam"
+  },
+  {
+    "text": "Zatwierdzam!",
+    "intent": "confirm",
+    "family": "Zatwierdzam"
+  },
+  {
+    "text": "Zgoda",
+    "intent": "confirm",
+    "family": "Zgoda"
+  },
+  {
+    "text": "Zgoda.",
+    "intent": "confirm",
+    "family": "Zgoda"
+  },
+  {
+    "text": "Zgoda!",
+    "intent": "confirm",
+    "family": "Zgoda"
+  },
+  {
+    "text": "OK",
+    "intent": "confirm",
+    "family": "OK"
+  },
+  {
+    "text": "OK.",
+    "intent": "confirm",
+    "family": "OK"
+  },
+  {
+    "text": "OK!",
+    "intent": "confirm",
+    "family": "OK"
+  },
+  {
+    "text": "Nie",
+    "intent": "reject",
+    "family": "Nie"
+  },
+  {
+    "text": "Nie.",
+    "intent": "reject",
+    "family": "Nie"
+  },
+  {
+    "text": "Nie!",
+    "intent": "reject",
+    "family": "Nie"
+  },
+  {
+    "text": "Rezygnuję",
+    "intent": "reject",
+    "family": "Rezygnuję"
+  },
+  {
+    "text": "Rezygnuję.",
+    "intent": "reject",
+    "family": "Rezygnuję"
+  },
+  {
+    "text": "Rezygnuję!",
+    "intent": "reject",
+    "family": "Rezygnuję"
+  },
+  {
+    "text": "Jednak nie",
+    "intent": "reject",
+    "family": "Jednak nie"
+  },
+  {
+    "text": "Jednak nie.",
+    "intent": "reject",
+    "family": "Jednak nie"
+  },
+  {
+    "text": "Jednak nie!",
+    "intent": "reject",
+    "family": "Jednak nie"
+  },
+  {
+    "text": "Nie potwierdzam",
+    "intent": "reject",
+    "family": "Nie potwierdzam"
+  },
+  {
+    "text": "Nie potwierdzam.",
+    "intent": "reject",
+    "family": "Nie potwierdzam"
+  },
+  {
+    "text": "Nie potwierdzam!",
+    "intent": "reject",
+    "family": "Nie potwierdzam"
+  },
+  {
+    "text": "Stop",
+    "intent": "reject",
+    "family": "Stop"
+  },
+  {
+    "text": "Stop.",
+    "intent": "reject",
+    "family": "Stop"
+  },
+  {
+    "text": "Stop!",
+    "intent": "reject",
+    "family": "Stop"
+  }
+]

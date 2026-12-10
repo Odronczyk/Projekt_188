@@ -76,4 +76,3 @@ od pustego formularza odpowiedzi uczestników i raportu rzeczywistego badania.
 Dokumentacja opisuje stan v1.0-rc1. Uruchomienie kontenera, zdalnego CI
 i niezależna instalacja nie mają potwierdzonych wyników. Ograniczenia parsera
 i metryk oraz status wymagań są opisane w dokumentacji i sprawozdaniu.
-

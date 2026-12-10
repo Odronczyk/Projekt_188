@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Uprzejmie proszę zarezerwować B202 na jutro",
+    "intent": "create"
+  },
+  {
+    "text": "Rezerwuj dla nas C303",
+    "intent": "create"
+  },
+  {
+    "text": "Chcę salę B202 w tym terminie",
+    "intent": "create"
+  },
+  {
+    "text": "Wynajmij mi salę A101 na godzinę",
+    "intent": "create"
+  },
+  {
+    "text": "Przenieś R-1 na 2027-05-01",
+    "intent": "change"
+  },
+  {
+    "text": "Zmień godzinę mojej rezerwacji",
+    "intent": "change"
+  },
+  {
+    "text": "Przełóż nasze spotkanie",
+    "intent": "change"
+  },
+  {
+    "text": "Przesuń R-2 na jutro",
+    "intent": "change"
+  },
+  {
+    "text": "Proszę anuluj R-1",
+    "intent": "cancel"
+  },
+  {
+    "text": "Odwołaj spotkanie w sali B202",
+    "intent": "cancel"
+  },
+  {
+    "text": "Usuń moją rezerwację R-3",
+    "intent": "cancel"
+  },
+  {
+    "text": "Skasuj tę rezerwację",
+    "intent": "cancel"
+  },
+  {
+    "text": "Czy możesz pokazać moje rezerwacje?",
+    "intent": "list"
+  },
+  {
+    "text": "Pokaż rezerwacje z tej sesji",
+    "intent": "list"
+  },
+  {
+    "text": "Wyświetl rezerwacje użytkownika",
+    "intent": "list"
+  },
+  {
+    "text": "Co mam zarezerwowane na jutro?",
+    "intent": "list"
+  },
+  {
+    "text": "Czy B202 jest dostępna?",
+    "intent": "availability"
+  },
+  {
+    "text": "Sprawdź termin 2027-05-02",
+    "intent": "availability"
+  },
+  {
+    "text": "Czy jutro A101 będzie wolna?",
+    "intent": "availability"
+  },
+  {
+    "text": "Czy sala C303 jest zajęta?",
+    "intent": "availability"
+  },
+  {
+    "text": "Jakie sale oferujesz?",
+    "intent": "rooms"
+  },
+  {
+    "text": "Pokaż sale do rezerwacji",
+    "intent": "rooms"
+  },
+  {
+    "text": "Wyświetl sale konferencyjne",
+    "intent": "rooms"
+  },
+  {
+    "text": "Poproszę katalog sal",
+    "intent": "rooms"
+  },
+  {
+    "text": "Podaj szczegóły C303",
+    "intent": "details"
+  },
+  {
+    "text": "Jakie wyposażenie ma B202?",
+    "intent": "details"
+  },
+  {
+    "text": "Ile osób pomieści A101?",
+    "intent": "details"
+  },
+  {
+    "text": "Podaj informacje o sali B202",
+    "intent": "details"
+  },
+  {
+    "text": "Potrzebna mi pomoc w obsłudze",
+    "intent": "help"
+  },
+  {
+    "text": "Co potrafisz zrobić?",
+    "intent": "help"
+  },
+  {
+    "text": "Jak działa rezerwowanie?",
+    "intent": "help"
+  },
+  {
+    "text": "Pokaż instrukcję",
+    "intent": "help"
+  },
+  {
+    "text": "Cześć asystencie",
+    "intent": "greet"
+  },
+  {
+    "text": "Hej, witam",
+    "intent": "greet"
+  },
+  {
+    "text": "Dzień dobry wszystkim",
+    "intent": "greet"
+  },
+  {
+    "text": "Witaj ponownie",
+    "intent": "greet"
+  },
+  {
+    "text": "Do widzenia asystencie",
+    "intent": "bye"
+  },
+  {
+    "text": "Do zobaczenia jutro",
+    "intent": "bye"
+  },
+  {
+    "text": "Żegnaj na dziś",
+    "intent": "bye"
+  },
+  {
+    "text": "To koniec rozmowy",
+    "intent": "bye"
+  },
+  {
+    "text": "Bardzo dziękuję za pomoc",
+    "intent": "thanks"
+  },
+  {
+    "text": "Dzięki za odpowiedź",
+    "intent": "thanks"
+  },
+  {
+    "text": "Serdecznie dziękuję",
+    "intent": "thanks"
+  },
+  {
+    "text": "Chciałem podziękować za wsparcie",
+    "intent": "thanks"
+  },
+  {
+    "text": "TAK!",
+    "intent": "confirm"
+  },
+  {
+    "text": "potwierdzam!",
+    "intent": "confirm"
+  },
+  {
+    "text": "ZATWIERDZAM.",
+    "intent": "confirm"
+  },
+  {
+    "text": "okej",
+    "intent": "confirm"
+  },
+  {
+    "text": "NIE!",
+    "intent": "reject"
+  },
+  {
+    "text": "rezygnuję.",
+    "intent": "reject"
+  },
+  {
+    "text": "jednak nie!",
+    "intent": "reject"
+  },
+  {
+    "text": "stop.",
+    "intent": "reject"
+  },
+  {
+    "text": "Jutro o 14:00",
+    "intent": "inform"
+  },
+  {
+    "text": "Na 90 minut",
+    "intent": "inform"
+  },
+  {
+    "text": "A101 jutro",
+    "intent": "inform"
+  },
+  {
+    "text": "2027-05-20",
+    "intent": "inform"
+  },
+  {
+    "text": "Jaka jest pogoda?",
+    "intent": "unknown"
+  },
+  {
+    "text": "Opowiedz dowcip",
+    "intent": "unknown"
+  },
+  {
+    "text": "Zrób coś ciekawego",
+    "intent": "unknown"
+  },
+  {
+    "text": "abc xyz",
+    "intent": "unknown"
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "D-01",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-01 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-02",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-02 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-03",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-03 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-04",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-04 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-05",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-05 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-06",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-06 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-07",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-07 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-08",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-08 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-09",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-09 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-10",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-10 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-11",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-11 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-12",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-12 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-13",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-13 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-14",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-14 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-15",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-15 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-16",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-16 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-17",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-17 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-18",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-18 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-19",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-19 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-20",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-20 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-21",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-21 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-22",
+    "turns": [
+      {
+        "text": "Zarezerwuj A101",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-22 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-23",
+    "turns": [
+      {
+        "text": "Zarezerwuj B202",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-23 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  },
+  {
+    "id": "D-24",
+    "turns": [
+      {
+        "text": "Zarezerwuj C303",
+        "expected": "clarify"
+      },
+      {
+        "text": "2027-05-24 o 10:00 na 60 minut",
+        "expected": "confirm"
+      },
+      {
+        "text": "Tak",
+        "expected": "completed"
+      }
+    ],
+    "expected_bookings": 1
+  }
+]

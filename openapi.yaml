@@ -1,0 +1,237 @@
+openapi: 3.1.0
+info:
+  title: ClarifyRoom API
+  description: Projekt 188. Lokalny system rezerwacji sal. Token Bearer przypisany
+    do sesji.
+  version: 1.0.0
+paths:
+  /api/health:
+    get:
+      summary: Stan usługi
+      operationId: health_api_health_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/rooms:
+    get:
+      summary: Katalog sal
+      operationId: rooms_api_rooms_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/sessions:
+    post:
+      summary: Utworzenie sesji
+      operationId: session_api_sessions_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SessionInput'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '429':
+          description: Limit sesji lub zapytań
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/sessions/{sid}/messages:
+    post:
+      summary: Wiadomość do asystenta
+      operationId: chat_api_sessions__sid__messages_post
+      parameters:
+      - name: sid
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Sid
+      - name: authorization
+        in: header
+        required: false
+        schema:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Authorization
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MessageInput'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '401':
+          description: Nieprawidłowy token
+        '413':
+          description: Przekroczony rozmiar
+        '422':
+          description: Błędne dane
+        '429':
+          description: Limit zapytań
+  /api/sessions/{sid}/bookings:
+    get:
+      summary: Rezerwacje bieżącej sesji
+      operationId: bookings_api_sessions__sid__bookings_get
+      parameters:
+      - name: sid
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Sid
+      - name: authorization
+        in: header
+        required: false
+        schema:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Authorization
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '401':
+          description: Nieprawidłowy token
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/sessions/{sid}:
+    delete:
+      summary: Usunięcie sesji i jej rezerwacji
+      operationId: delete_api_sessions__sid__delete
+      parameters:
+      - name: sid
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Sid
+      - name: authorization
+        in: header
+        required: false
+        schema:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Authorization
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '401':
+          description: Nieprawidłowy token
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/results:
+    get:
+      summary: Odczyt zapisanego eksperymentu
+      operationId: results_api_results_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '404':
+          description: Brak wyników
+components:
+  schemas:
+    HTTPValidationError:
+      properties:
+        detail:
+          items:
+            $ref: '#/components/schemas/ValidationError'
+          type: array
+          title: Detail
+      type: object
+      title: HTTPValidationError
+    MessageInput:
+      properties:
+        message:
+          type: string
+          maxLength: 1000
+          minLength: 1
+          title: Message
+          examples:
+          - Zarezerwuj B202 jutro o 10:00 na 60 minut
+      type: object
+      required:
+      - message
+      title: MessageInput
+    SessionInput:
+      properties:
+        mode:
+          type: string
+          enum:
+          - clarify
+          - baseline
+          title: Mode
+          default: clarify
+        style:
+          type: string
+          enum:
+          - formal
+          - informal
+          - technical
+          title: Style
+          default: formal
+      type: object
+      title: SessionInput
+    ValidationError:
+      properties:
+        loc:
+          items:
+            anyOf:
+            - type: string
+            - type: integer
+          type: array
+          title: Location
+        msg:
+          type: string
+          title: Message
+        type:
+          type: string
+          title: Error Type
+        input:
+          title: Input
+        ctx:
+          type: object
+          title: Context
+      type: object
+      required:
+      - loc
+      - msg
+      - type
+      title: ValidationError

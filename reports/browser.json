@@ -1,0 +1,30 @@
+{
+  "errors": [],
+  "mobileOverflow": false,
+  "audit": [
+    {
+      "page": "chat",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds"
+        }
+      ],
+      "passes": 28
+    },
+    {
+      "page": "experiment",
+      "violations": [],
+      "incomplete": [],
+      "passes": 25
+    },
+    {
+      "page": "guide",
+      "violations": [],
+      "incomplete": [],
+      "passes": 23
+    }
+  ],
+  "e2e": "passed"
+}

@@ -1,0 +1,103 @@
+{
+  "status": "simulation",
+  "source": "data/sus_simulation.json",
+  "description": "Pięć założonych profili odpowiedzi opracowanych z pomocą AI na prośbę autora projektu. Służą pokazaniu obliczeń SUS; nie pochodzą od uczestników i nie przewidują ich opinii. Uwzględniono zróżnicowane odpowiedzi dające wyniki poniżej i powyżej progu 68.",
+  "real_participants": 0,
+  "simulated_profiles": 5,
+  "mean_sus": 74.5,
+  "simulated_mean_at_least_68": true,
+  "meets_minimum_participants": false,
+  "meets_usability_requirement": false,
+  "results": [
+    {
+      "profile": "S01",
+      "answers": [
+        4,
+        2,
+        4,
+        1,
+        4,
+        2,
+        4,
+        1,
+        4,
+        2
+      ],
+      "odd_sum": 15,
+      "even_sum": 17,
+      "sus": 80.0
+    },
+    {
+      "profile": "S02",
+      "answers": [
+        5,
+        1,
+        5,
+        2,
+        4,
+        1,
+        5,
+        2,
+        4,
+        1
+      ],
+      "odd_sum": 18,
+      "even_sum": 18,
+      "sus": 90.0
+    },
+    {
+      "profile": "S03",
+      "answers": [
+        4,
+        3,
+        4,
+        2,
+        3,
+        2,
+        4,
+        3,
+        4,
+        2
+      ],
+      "odd_sum": 14,
+      "even_sum": 13,
+      "sus": 67.5
+    },
+    {
+      "profile": "S04",
+      "answers": [
+        4,
+        2,
+        5,
+        2,
+        4,
+        2,
+        4,
+        2,
+        5,
+        2
+      ],
+      "odd_sum": 17,
+      "even_sum": 15,
+      "sus": 80.0
+    },
+    {
+      "profile": "S05",
+      "answers": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "odd_sum": 12,
+      "even_sum": 10,
+      "sus": 55.0
+    }
+  ]
+}

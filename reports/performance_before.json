@@ -1,0 +1,11 @@
+{
+  "users": 100,
+  "requests_measured": 300,
+  "duration_s": 9.380858700009412,
+  "p50_ms": 1817.7413000012166,
+  "p95_ms": 2213.7582749892317,
+  "errors": [],
+  "platform": "Windows-11-10.0.26200-SP0",
+  "profile": "loopback HTTP, 100 równoległych użytkowników, 3 tury na użytkownika, limiter 20000/min; profil domyślny 120/min",
+  "passed": false
+}
