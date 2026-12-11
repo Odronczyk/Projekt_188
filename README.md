@@ -9,6 +9,17 @@ Lokalny system rezerwacji sal z kontekstem rozmowy. Porównuje strategię
 bazową z doprecyzowywaniem niepełnych poleceń. Obsługuje rezerwację, zmianę,
 anulowanie oraz informacje o salach i własnych rezerwacjach.
 
+## Linki do materiałów
+
+Repozytorium: [Odronczyk/Projekt_188](https://github.com/Odronczyk/Projekt_188).
+
+- Dokumentacja: [PDF](deliverables/Dokumentacja_188.pdf) · [DOCX](deliverables/Dokumentacja_188.docx).
+- Sprawozdanie: [PDF](deliverables/Sprawozdanie_188.pdf) · [DOCX](deliverables/Sprawozdanie_188.docx).
+- [Prezentacja PowerPoint](deliverables/Prezentacja_188_Damian_Odroniec.pptx).
+- Karta projektu: [PDF](deliverables/Karta_projektu_188.pdf) · [DOCX](deliverables/Karta_projektu_188.docx).
+- SUS — procedura i oznaczona symulacja: [PDF](deliverables/Badanie_SUS_188.pdf) · [DOCX](deliverables/Badanie_SUS_188.docx).
+- [Zakończony pomyślnie przebieg CI z 10.12.2026](https://github.com/Odronczyk/Projekt_188/actions/runs/48565689408).
+
 ## Materiały projektu
 
 - `deliverables/`: dokumentacja, sprawozdanie, karta projektu i materiał SUS
@@ -73,6 +84,7 @@ SUS obejmuje oznaczoną symulację pięciu profili (średnia 74,5/100),
 nie badanie z uczestnikami. Dane i wynik symulacji przechowywane są oddzielnie
 od pustego formularza odpowiedzi uczestników i raportu rzeczywistego badania.
 
-Dokumentacja opisuje stan v1.0-rc1. Uruchomienie kontenera, zdalnego CI
-i niezależna instalacja nie mają potwierdzonych wyników. Ograniczenia parsera
+Dokumentacja opisuje stan v1.0-rc1. Zdalny CI, w tym skan zależności
+i budowa obrazu Docker, zakończył się powodzeniem 10.12.2026. Start kontenera
+i niezależna instalacja wymagają weryfikacji. Ograniczenia parsera
 i metryk oraz status wymagań są opisane w dokumentacji i sprawozdaniu.
