@@ -18,8 +18,8 @@ Repozytorium: [Odronczyk/Projekt_188](https://github.com/Odronczyk/Projekt_188).
 - Sprawozdanie: [PDF](deliverables/Sprawozdanie_188.pdf) · [DOCX](deliverables/Sprawozdanie_188.docx).
 - [Prezentacja PowerPoint](deliverables/Prezentacja_188_Damian_Odroniec.pptx).
 - Karta projektu: [PDF](deliverables/Karta_projektu_188.pdf) · [DOCX](deliverables/Karta_projektu_188.docx).
-- SUS — procedura i oznaczona symulacja: [PDF](deliverables/Badanie_SUS_188.pdf) · [DOCX](deliverables/Badanie_SUS_188.docx).
-- [Zakończony pomyślnie przebieg CI z 10.12.2026](https://github.com/Odronczyk/Projekt_188/actions/runs/48565689408).
+- Materiały do obliczania SUS: [PDF](deliverables/Badanie_SUS_188.pdf) · [DOCX](deliverables/Badanie_SUS_188.docx).
+- [Wynik kontroli kodu z 16.12.2026](https://github.com/Odronczyk/Projekt_188/actions/runs/49774386887).
 
 ## Materiały projektu
 
@@ -82,7 +82,6 @@ python -m pytest --cov-fail-under=70
 python -m scripts.evaluate
 python -m scripts.load_test
 python -m scripts.export_api
-python -m scripts.sus_score --simulate
 python -m mkdocs build --strict
 ```
 
@@ -96,15 +95,13 @@ npx playwright install chromium
 npm run qa:browser
 ```
 
-## Pochodzenie danych i ograniczenia
+## Zakres pomiarów
 
-Zbiór scenariuszy jest autorski. OpenAI Codex wspierało kod, zbiór,
-dokumentację i prezentację. Raporty automatyczne pochodzą z uruchomień programu.
-SUS obejmuje oznaczoną symulację pięciu profili (średnia 74,5/100),
-nie badanie z uczestnikami. Dane i wynik symulacji przechowywane są oddzielnie
-od pustego formularza odpowiedzi uczestników i raportu rzeczywistego badania.
+W eksperymencie porównano reakcje dwóch strategii na 109 poleceń.
+Strategia bazowa wybrała oczekiwane działanie w 61 przypadkach,
+a doprecyzowanie w 106. Eksperyment dotyczy decyzji podejmowanych na
+podstawie tekstu. Nowe rozmowy nie zmieniają zapisanych wyników.
 
-Dokumentacja opisuje stan v1.0-rc1. Zdalny CI, w tym skan zależności
-i budowa obrazu Docker, zakończył się powodzeniem 10.12.2026. Start kontenera
-i niezależna instalacja wymagają weryfikacji. Ograniczenia parsera
-i metryk oraz status wymagań są opisane w dokumentacji i sprawozdaniu.
+Wykonano 43 testy aplikacji w pytest i 40 automatycznych sprawdzeń logiki
+sterowania głosem. Przy opracowaniu kodu, zbioru scenariuszy, dokumentacji
+i prezentacji wykorzystano OpenAI Codex.
