@@ -1,6 +1,7 @@
 'use strict';
 const $ = s => document.querySelector(s);
 let session = null, evaluation = null, busy = false;
+const voice = window.createVoiceControls({ send, isBusy: () => busy, hasSession: () => Boolean(session) });
 async function api(path, method = 'GET', body) {
   const headers = { 'Content-Type': 'application/json' };
   if (session) headers.Authorization = `Bearer ${session.token}`;
@@ -14,12 +15,13 @@ async function api(path, method = 'GET', body) {
   } finally { clearTimeout(timeout); }
 }
 function node(tag, text, cls) { const el = document.createElement(tag); if (text !== undefined) el.textContent = text; if (cls) el.className = cls; return el; }
-function addMessage(text, who) { const el = node('div', undefined, `message ${who}`); el.append(node('span', who === 'user' ? 'TY' : 'ASYSTENT', 'speaker'), node('p', text)); $('#messages').append(el); $('#messages').scrollTop = $('#messages').scrollHeight; }
+function addMessage(text, who) { const el = node('div', undefined, `message ${who}`); el.append(node('span', who === 'user' ? 'TY' : 'ASYSTENT', 'speaker'), node('p', text)); $('#messages').append(el); $('#messages').scrollTop = $('#messages').scrollHeight; if (who === 'assistant') voice.speak(text); }
 function error(e) { $('#error').textContent = e.name === 'AbortError' ? 'Przekroczono czas oczekiwania. Sprawdź rezerwacje przed ponowieniem potwierdzenia.' : e.message; }
 async function refreshBookings() { if (!session) return; const bs = await api(`/api/sessions/${session.id}/bookings`); $('#bookings').replaceChildren(...(bs.length ? bs.map(b => node('li', `R-${b.id} · ${b.room} · ${b.day} ${b.start} · ${b.duration} min`)) : [node('li', 'Brak rezerwacji.')])); }
 async function startSession() {
   if (busy) return;
-  busy = true;
+  voice.reset();
+  busy = true; voice.update();
   try {
     if (session) { await api(`/api/sessions/${session.id}`, 'DELETE'); session = null; }
     session = await api('/api/sessions', 'POST', { mode: $('#mode').value, style: $('#style').value });
@@ -27,16 +29,18 @@ async function startSession() {
     $('#session-status').textContent = session.mode === 'clarify' ? 'Doprecyzowanie włączone' : 'Strategia bazowa';
     addMessage('Cześć! Jestem automatycznym asystentem rezerwacji sal. Podaj salę, datę, godzinę i czas trwania. Możemy ustalić szczegóły w rozmowie.', 'assistant');
     await refreshBookings(); $('#message').focus();
-  } catch (e) { error(e); } finally { busy = false; }
+  } catch (e) { error(e); } finally { busy = false; voice.update(); }
 }
 async function send(text) {
   if (busy || !text.trim()) return;
+  if (text.length > $('#message').maxLength) { voice.cancel(); error(new Error('Wiadomość może mieć najwyżej 1000 znaków. Skróć tekst i spróbuj ponownie.')); return; }
   if (!session) { error(new Error('Rozpocznij nową sesję.')); return; }
-  busy = true; $('#send').disabled = true; $('#error').textContent = '';
+  voice.cancel();
+  busy = true; voice.update(); $('#send').disabled = true; $('#error').textContent = '';
   addMessage(text, 'user'); $('#message').value = ''; $('#counter').textContent = '0 / 1000';
   try { const r = await api(`/api/sessions/${session.id}/messages`, 'POST', { message: text }); addMessage(r.reply, 'assistant'); await refreshBookings(); }
   catch (e) { error(e); }
-  finally { busy = false; $('#send').disabled = false; $('#message').focus(); }
+  finally { busy = false; voice.update(); $('#send').disabled = false; $('#message').focus(); }
 }
 $('#chat-form').addEventListener('submit', e => { e.preventDefault(); send($('#message').value); });
 $('#message').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(e.target.value); } });
@@ -44,14 +48,18 @@ $('#message').addEventListener('input', e => $('#counter').textContent = `${e.ta
 $('#new-session').addEventListener('click', startSession);
 document.querySelectorAll('[data-prompt]').forEach(b => b.addEventListener('click', () => send(b.dataset.prompt)));
 document.querySelectorAll('[data-page]').forEach(b => b.addEventListener('click', () => {
+  voice.cancel();
   document.querySelectorAll('.page').forEach(p => p.hidden = p.id !== `page-${b.dataset.page}`);
   document.querySelectorAll('[data-page]').forEach(x => x.removeAttribute('aria-current')); b.setAttribute('aria-current', 'page');
   if (b.dataset.page === 'experiment') loadResults();
 }));
 $('#delete-session').addEventListener('click', async () => {
   if (busy) return;
+  voice.reset();
+  busy = true; voice.update();
   try { if (session) await api(`/api/sessions/${session.id}`, 'DELETE'); session = null; $('#messages').replaceChildren(); $('#bookings').replaceChildren(node('li', 'Brak rezerwacji.')); $('#session-status').textContent = 'Sesja zakończona'; $('#privacy-status').textContent = 'Usunięto sesję i jej rezerwacje. Możesz rozpocząć nową rozmowę.'; }
   catch(e) { $('#privacy-status').textContent = e.message; }
+  finally { busy = false; voice.update(); }
 });
 const pct = n => `${(n * 100).toFixed(1)}%`;
 async function loadResults() {
